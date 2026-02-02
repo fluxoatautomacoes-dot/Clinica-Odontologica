@@ -1,0 +1,8 @@
+{
+  "name": "SorrisoDigital",
+  "description": "Uma plataforma integrada para gestão de atendimento odontológico automatizado via WhatsApp, com agendamento inteligente, IA e análise de dados.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
